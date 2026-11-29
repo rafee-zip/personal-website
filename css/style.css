@@ -466,36 +466,3 @@ footer {
   image-rendering: pixelated;
   filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.75));
 }
-
-.profile-photo .me-arrows {
-  position: absolute;
-  z-index: 2;
-  left: calc(50% - 230px);
-  top: 50%;
-  width: 180px;
-  height: 180px;
-  opacity: 0.2;
-  object-fit: contain;
-  border: 0;
-  border-radius: 0;
-  clip-path: none;
-  transform: translateY(-50%) scaleX(-1);
-  filter: sepia(0.55) saturate(1.25) hue-rotate(345deg);
-  pointer-events: none;
-}
-
-@media (max-width: 640px) {
-  .profile-photo .me-arrows {
-    left: calc(50% - 190px);
-    width: 150px;
-    height: 150px;
-  }
-}
-
-.profile-photo img:not(.me-arrows) {
-  position: relative;
-  z-index: 1;
-  filter:
-    drop-shadow(0 0 1px rgba(200, 76, 45, 0.95))
-    drop-shadow(0 0 5px rgba(137, 52, 33, 0.75));
-}
